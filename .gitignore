@@ -1,0 +1,13 @@
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+public/index.html
+Band-Leader.html
+*.pdf
+*.zip
+*.sqlite*
+*.log
+*.pem
+*.key
+.secrets*

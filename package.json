@@ -1,0 +1,20 @@
+{
+  "name": "band-leader",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "node --test",
+    "build": "node build.mjs",
+    "dev": "npm run build && wrangler dev"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "lucide": "^0.468.0",
+    "prettier": "^3.10.3",
+    "wrangler": "^4.176.0"
+  },
+  "private": true
+}
