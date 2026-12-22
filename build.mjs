@@ -1,5 +1,8 @@
 import { build } from "esbuild";
 import fs from "node:fs";
+
+fs.mkdirSync("public", { recursive: true });
+
 const result = await build({
   entryPoints: ["app.js"],
   bundle: true,
